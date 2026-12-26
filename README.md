@@ -9,6 +9,8 @@
 
 ![Screenshot](screenshots/screenshot.png)
 
+fork自https://github.com/Yubyf/QuoteLockX 试图增加对Android17的支持。全程使用Antigravity
+
 Welcome to QuoteLockX, a fork of the original [QuoteLock](https://github.com/apsun/QuoteLock) module
 designed to display quotes on your lock screen for a little bit of inspiration and motivation
 throughout the day. This fork is continuously maintained as the
